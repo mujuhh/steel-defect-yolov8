@@ -1,0 +1,39 @@
+Ultralytics YOLOv8.1.29 🚀 Python-3.8.10 torch-2.0.0+cu118 CUDA:0 (NVIDIA GeForce RTX 2080 Ti, 11012MiB)
+mymodel summary (fused): 168 layers, 3006818 parameters, 0 gradients, 8.1 GFLOPs
+                   all        360        831      0.688      0.717      0.758       0.45
+               crazing        360        126      0.554      0.278       0.42      0.169
+             inclusion        360        196      0.645      0.786      0.799      0.448
+               patches        360        192      0.839      0.885      0.934      0.612
+        pitted_surface        360         95      0.817      0.768      0.841      0.563
+       rolled-in_scale        360        116      0.552      0.629      0.621      0.333
+             scratches        360        106      0.723      0.953      0.936      0.576
+Speed: 0.3ms preprocess, 5.4ms inference, 0.0ms loss, 1.5ms postprocess per image
+FPS:184.828
+Saving runs/detect/val/predictions.json...
+Results saved to runs/detect/val
+loading annotations into memory...
+Done (t=0.00s)
+category names: ['crazing', 'inclusion', 'patches', 'pitted_surface', 'rolled-in_scale', 'scratches']
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.19s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=0.81s).
+Accumulating evaluation results...
+DONE (t=0.20s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.442, per category = [ 0.170  0.438  0.598  0.559  0.328  0.557]
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.758, per category = [ 0.435  0.795  0.928  0.836  0.619  0.934]
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.459, per category = [ 0.069  0.449  0.704  0.558  0.338  0.636]
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.424, per category = [-1.000  0.361  0.438 -1.000  0.600  0.298]
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.373, per category = [ 0.146  0.488  0.593  0.128  0.296  0.588]
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.568, per category = [ 0.209  0.780  0.729  0.607  0.467  0.617]
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.276, per category = [ 0.104  0.213  0.275  0.498  0.217  0.348]
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.593, per category = [ 0.402  0.581  0.678  0.707  0.528  0.659]
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.648, per category = [ 0.582  0.620  0.690  0.731  0.597  0.666]
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.574, per category = [-1.000  0.574  0.593 -1.000  0.600  0.527]
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.620, per category = [ 0.601  0.638  0.677  0.520  0.606  0.680]
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.724, per category = [ 0.558  0.880  0.800  0.755  0.552  0.800]

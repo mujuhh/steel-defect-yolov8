@@ -1,0 +1,10 @@
+# Tested: Python 3.8 + torch 2.0.0 (CUDA 11.8) for training, Python 3.10 + torch 2.2.2 (CPU) for evaluation.
+# Install PyTorch first, matching your CUDA version: https://pytorch.org/get-started/locally/
+torch>=1.13
+torchvision>=0.14
+ultralytics==8.1.29   # steeldet patches this exact version's model parser
+numpy<2
+opencv-python
+pandas
+matplotlib
+pycocotools
